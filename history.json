@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-09-18T23:50:42.335028+02:00",
-    "skipped": true,
-    "skip_reason": "Ausserhalb Zeitfenster oder Wochenende",
-    "results": []
-  },
-  {
     "timestamp": "2026-09-21T20:30:35.983657+02:00",
     "skipped": false,
     "skip_reason": "",
@@ -2358,6 +2352,12 @@
   },
   {
     "timestamp": "2026-12-09T00:56:10.245556+01:00",
+    "skipped": true,
+    "skip_reason": "Ausserhalb Zeitfenster oder Wochenende",
+    "results": []
+  },
+  {
+    "timestamp": "2026-12-10T04:57:45.679501+01:00",
     "skipped": true,
     "skip_reason": "Ausserhalb Zeitfenster oder Wochenende",
     "results": []
