@@ -1,11 +1,5 @@
 [
   {
-    "timestamp": "2026-09-30T00:32:38.884696+02:00",
-    "skipped": true,
-    "skip_reason": "Ausserhalb Zeitfenster oder Wochenende",
-    "results": []
-  },
-  {
     "timestamp": "2026-09-30T20:17:55.535599+02:00",
     "skipped": false,
     "skip_reason": "",
@@ -2320,5 +2314,11 @@
         "error": "zu wenig Kursdaten"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-26T00:28:04.834894+01:00",
+    "skipped": true,
+    "skip_reason": "Ausserhalb Zeitfenster oder Wochenende",
+    "results": []
   }
 ]
